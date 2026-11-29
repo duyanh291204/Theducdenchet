@@ -1,0 +1,19 @@
+{
+  "name": "THÉP // NO EXCUSES",
+  "short_name": "THÉP",
+  "description": "Kỷ luật sắt. Không lý do.",
+  "start_url": "/Theducdenchet/",
+  "scope": "/Theducdenchet/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
